@@ -63,16 +63,17 @@ export function Overview({ onNavigate }: { onNavigate: (p: string) => void }) {
         <div className="absolute inset-0 bg-grid-faint [background-size:32px_32px] opacity-30" />
         <div className="relative">
           <Chip tone="brand">
-            <Flame size={13} /> AI Clipping Studio + Content Strategist
+            <Flame size={13} /> Clipping Studio + Content Strategist
           </Chip>
           <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-tight tracking-tight text-white lg:text-4xl">
-            Generate clips that are built to{" "}
-            <span className="text-gradient">perform</span>, then grow with
-            data-driven intelligence.
+            Clip any niche into{" "}
+            <span className="text-gradient">performing</span> content, then grow
+            with data-driven intelligence.
           </h2>
           <p className="mt-3 max-w-xl text-sm text-white/60">
-            One platform to clip, predict, schedule and learn — every clip gets a
-            transparent Viral Potential Score and a clear path to improve it.
+            One platform to clip, predict, schedule and learn across every niche —
+            every clip gets a transparent Viral Potential Score and a clear path
+            to improve it.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Button variant="primary" onClick={() => onNavigate("projects")}>

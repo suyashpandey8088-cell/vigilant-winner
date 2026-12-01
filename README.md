@@ -1,11 +1,17 @@
 # ClipForge AI — Viral Intelligence & Content Growth Engine
 
-ClipForge AI is an AI-powered content growth platform that combines an AI
-clipping studio with a content strategist and social-media growth assistant.
-It generates clips from a source video, predicts each clip's **Viral Potential
+ClipForge AI is an AI-powered content growth platform that combines a clipping
+studio with a content strategist and social-media growth assistant. It works
+**across every niche** — technology, business, finance, education, gaming,
+fitness, lifestyle, entertainment, and more — not just one topic area. It
+generates clips from a source video, predicts each clip's **Viral Potential
 Score**, explains the score, suggests improvements, discovers trending topics,
 generates content ideas and hooks, recommends posting schedules, and learns
 from real performance data over time.
+
+> **Clean start, no demo content.** The workspace opens empty — there are no
+> preset projects, clips, calendar posts, or metrics. You create everything
+> yourself. The trend library is reference discovery data, not projects.
 
 > **Transparency first.** Scores are *heuristic, directional* **Viral Potential
 > Scores** — not guaranteed outcomes. Calibrated probability estimates activate
