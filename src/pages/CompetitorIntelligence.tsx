@@ -205,7 +205,7 @@ function AddCompetitorModal({
 }) {
   const [url, setUrl] = useState("");
   const [name, setName] = useState("");
-  const [niche, setNiche] = useState<Niche>("artificial-intelligence");
+  const [niche, setNiche] = useState<Niche>("technology");
 
   const submit = () => {
     if (!url.trim()) return;

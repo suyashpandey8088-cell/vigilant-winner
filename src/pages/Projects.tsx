@@ -125,7 +125,7 @@ export function Projects({ onNavigate }: { onNavigate: (p: string) => void }) {
         open={!!genFor}
         onClose={() => setGenFor(null)}
         projectId={genFor ?? ""}
-        niche={projects.find((p) => p.id === genFor)?.niche ?? "artificial-intelligence"}
+        niche={projects.find((p) => p.id === genFor)?.niche ?? "technology"}
         onGenerate={generateForProject}
       />
     </div>
@@ -159,7 +159,7 @@ function NewProjectModal({
   onCreate: (name: string, niche: Niche, source: "upload" | "url", label: string, dur: number) => void;
 }) {
   const [name, setName] = useState("");
-  const [niche, setNiche] = useState<Niche>("artificial-intelligence");
+  const [niche, setNiche] = useState<Niche>("technology");
   const [source, setSource] = useState<"upload" | "url">("url");
   const [label, setLabel] = useState("");
   const [dur, setDur] = useState("420");
